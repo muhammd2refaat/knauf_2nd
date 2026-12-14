@@ -1,0 +1,8 @@
+../Core/Src/tim.c:32:6:MX_TIM1_Init	3
+../Core/Src/tim.c:77:6:MX_TIM2_Init	3
+../Core/Src/tim.c:121:6:MX_TIM3_Init	5
+../Core/Src/tim.c:169:6:HAL_TIM_Encoder_MspInit	3
+../Core/Src/tim.c:229:6:HAL_TIM_PWM_MspInit	2
+../Core/Src/tim.c:248:6:HAL_TIM_MspPostInit	2
+../Core/Src/tim.c:277:6:HAL_TIM_Encoder_MspDeInit	3
+../Core/Src/tim.c:322:6:HAL_TIM_PWM_MspDeInit	2
